@@ -1,5 +1,6 @@
 **Hello its Kin here**                                                                                                                                    
 **Software Product Engineer** based in the Philippines. I build AI-native systems, interactive interfaces,cross-platform mobile apps, and websites.     
+**My favorite hobby aside from building is shipping
 *Always open to collaborating on interesting products, system architectures, and complex engineering challenges. Let's build.*   
 <p align="left">                                                                                                                                          
 <a href="https://kinperez.com" target="_blank"><img src="https://img.shields.io/badge/-121110?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a> &nbsp;&nbsp;                                                                                                
